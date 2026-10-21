@@ -78,6 +78,10 @@ I am an assistant professor in [School of Computing and Augmented Intelligence](
   <!-- Always visible: first four news items. -->
   <ul class="news-list">
     <li>
+      <time>Oct 2026</time>
+      <span>Will be serving as an AC at <b>ICML 2027</b></span>
+    </li>
+    <li>
       <time>Sep 2026</time>
       <span>One paper accepted at <b>NeurIPS 2026</b>, recognized as a top AC reviewer</span>
     </li>
