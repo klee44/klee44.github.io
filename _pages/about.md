@@ -79,11 +79,11 @@ I am an assistant professor in [School of Computing and Augmented Intelligence](
   <ul class="news-list">
     <li>
       <time>Dec 2026</time>
-      <span>One paper accepted at <b>AAAI</b></span>
+      <span>One paper accepted at <b>AAAI 2027</b></span>
     </li>
     <li>
       <time>Dec 2026</time>
-      <span>Two workshop papers accepted at <b>IEEE BigData</b></span>
+      <span>Two workshop papers accepted at <b>IEEE BigData 2026</b></span>
     </li>
     <li>
       <time>Nov 2026</time>
