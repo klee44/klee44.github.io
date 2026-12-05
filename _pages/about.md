@@ -78,6 +78,18 @@ I am an assistant professor in [School of Computing and Augmented Intelligence](
   <!-- Always visible: first four news items. -->
   <ul class="news-list">
     <li>
+      <time>Dec 2026</time>
+      <span>One paper accepted at <b>AAAI</b></span>
+    </li>
+    <li>
+      <time>Dec 2026</time>
+      <span>Two workshop papers accepted at <b>IEEE BigData</b></span>
+    </li>
+    <li>
+      <time>Nov 2026</time>
+      <span>One paper accepted by <i>Computer Methods in Applied Mechanics and Engineering</i></span>
+    </li>
+    <li>
       <time>Oct 2026</time>
       <span>Will be serving as an AC at <b>ICML 2027</b></span>
     </li>
@@ -89,26 +101,6 @@ I am an assistant professor in [School of Computing and Augmented Intelligence](
       <time>Sep 2026</time>
       <span>Received the KOCSEA Young Faculty Award (K-YFA) from <a href="https://www.kocseaa.org/v2/">KOCSEA</a>.</span>
     </li>
-    <li>
-      <time>Sep 2026</time>
-      <span>One paper accepted at LoG conference 2026</span>
-    </li>
-    <li>
-      <time>Sep 2026</time>
-      <span>Congrats to Jesse and Xuanming on their Fall internships at NVIDIA and Amazon.</span>
-    </li>
-    <li>
-      <time>Aug 2026</time>
-      <span>Started a new Hoenywell-sponsored project</span>
-    </li>
-    <li>
-      <time>Aug 2026</time>
-      <span>Will be serving as an AC at <b>ICLR 2027</b></span>
-    </li>
-    <li>
-      <time>Jun 2026</time>
-      <span>Received Google TPU support!</span>
-    </li>
   </ul>
 
   <details markdown="0">
@@ -116,6 +108,26 @@ I am an assistant professor in [School of Computing and Augmented Intelligence](
 
     <!-- Move an entire li block above to feature another news item. -->
     <ul class="news-list">
+      <li>
+        <time>Sep 2026</time>
+        <span>One paper accepted at LoG conference 2026</span>
+      </li>
+      <li>
+        <time>Sep 2026</time>
+        <span>Congrats to Jesse and Xuanming on their Fall internships at NVIDIA and Amazon.</span>
+      </li>
+      <li>
+        <time>Aug 2026</time>
+        <span>Started a new Hoenywell-sponsored project</span>
+      </li>
+      <li>
+        <time>Aug 2026</time>
+        <span>Will be serving as an AC at <b>ICLR 2027</b></span>
+      </li>
+      <li>
+        <time>Jun 2026</time>
+        <span>Received Google TPU support!</span>
+      </li>
       <li>
         <time>Jun 2026</time>
         <span>Congrats to Fan, Jesse, and Xuanming on their Summer internships at Siemens, Applied Materials, and Capital One.</span>
